@@ -1,26 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jotinder Bhamra</title>
-    <link rel="stylesheet" href="/style.css">
-    <script src="/script.js" defer></script>
-    
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="Portfolio" />
-    <link rel="manifest" href="/site.webmanifest" />   
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jotinder Bhamra</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="/img/smallbear.png" sizes="96x96" />
+  <link rel="shortcut icon" href="/img/smallbear.png" />
+  <link rel="apple-touch-icon" sizes="300x300" href="/img/bear.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <div class="wrapper">
-     <h1>Jotinder Bhamra</h1>
-    <p>Computer Science and Statistics student @ University of Auckland</p>
+
+  <!-- Top Navigation -->
+  <nav class="topnav">
+    <div class="topnav__inner wrapper">
+      <span class="topnav__name">Jotinder Bhamra</span>
+      <img src="/img/smallbear.png" alt="" class="topnav__icon" aria-hidden="true"
+           onerror="this.style.display='none'">
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero__card wrapper">
+
+      <div class="hero__text">
+        <div>
+          <h1>Jotinder Bhamra</h1>
+          <p class="hero__subtitle">CS + Stats @ the University of Auckland</p>
+        </div>
+
+        <div>
+          <p class="hero__socials-label"><strong>Social Links:</strong></p>
+          <ul class="socials-list">
+            <li><a href="https://instagram.com/jotinder.bhamra" target="_blank">Instagram - @jotinder.bhamra</a></li>
+            <li><a href="https://github.com/JotinderBhamra" target="_blank">Github - @JotinderBhamra</a></li>
+            <li><a href="https://linkedin.com/in/jotinderbhamra" target="_blank">Linkedin - @Jotinder Bhamra</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="hero__image">
+        <img src="/img/bear.png" alt="Jotinder Bhamra">
+      </div>
 
     </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="hero__card hero__card--about wrapper">
+      <h2>More about me:</h2>
+      <p>I am a first-year student at the University of Auckland studying a Bachelor of Science majoring in Computer Science and Statistics.</p>
+      <p>I am currently developing my programming skills through a range of solo and collaborative projects, focusing on building practical applications and strengthening my understanding of software development fundamentals.</p>
+      <div>
+        <p>My current skills consist of:</p>
+        <ul class="skills-list">
+          <li>Python</li>
+          <li>C</li>
+          <li>HTML, CSS, and JavaScript</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Wrapper -->
+  <section class="projects-banner wrapper">
+    <h3>print("some projects i have worked on ...")</h3>
+  </section>
+
+  <!-- Project section -->
+  <section class="projects">
+    <div class="projects__inner wrapper">
+
+      <div>
+        <p class="error-type">TypeError:</p>
+        <p class="error-msg">'projects' located within GitHub</p>
+        <p class="error-note">(projects/demos will be added at a later date)</p>
+      </div>
+
+      <div class="projects__logo">
+          <a href="https://github.com/JotinderBhamra" target="_blank">
+            <img src="/img/githubimage.png" alt="GitHub">
+          </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Jotinder Bhamra. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
